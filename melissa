@@ -1,0 +1,7 @@
+segunda=[2km]
+sabado=[4km]
+domingo[2km]
+segunda=2
+sabado=segunda.2
+domingo=sabado 2
+print(domingo)
